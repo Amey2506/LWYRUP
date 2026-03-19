@@ -1,8 +1,6 @@
 'use client';
 
-// @ts-ignore
 import { useChat } from 'ai/react';
-import { type Message } from 'ai';
 import { useEffect, useRef, useState } from 'react';
 import ReactMarkdown from 'react-markdown';
 import { Send, AlertTriangle } from 'lucide-react';
@@ -74,7 +72,7 @@ export default function LWYRUPChat() {
         {messages.length === 0 ? (
           <div className="flex flex-col items-center justify-center flex-1 w-full max-w-2xl text-center space-y-8 mt-[10vh]">
             <h2 className="text-xl sm:text-2xl font-bold text-zinc-300">
-              In legal trouble? Don't drink and drive, but if you do, call me. <span className="text-[#ffb700] block mt-2 text-3xl font-black italic">MAKE IT QUICK.</span>
+              In legal trouble? Don&apos;t drink and drive, but if you do, call me. <span className="text-[#ffb700] block mt-2 text-3xl font-black italic">MAKE IT QUICK.</span>
             </h2>
             <div className="flex flex-col space-y-3 w-full max-w-md">
               {suggestedPrompts.map((prompt, i) => (
@@ -91,7 +89,7 @@ export default function LWYRUPChat() {
           </div>
         ) : (
           <div className="w-full max-w-2xl space-y-6 pb-20">
-            {(messages as any[]).map((m: any) => (
+            {messages.map((m) => (
               <div
                 key={m.id}
                 className={`flex w-full animate-slideIn ${m.role === 'user' ? 'justify-end' : 'justify-start'}`}
