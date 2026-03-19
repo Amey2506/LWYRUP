@@ -1,36 +1,68 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# LWYRUP - Your Personal Legal Fixer ⚖️
+
+> "In legal trouble? Don't drink and drive, but if you do, call me."
+
+LWYRUP is a high-energy, fast-talking chatbot inspired by everyone's favorite "criminal" lawyer. Built with Next.js and powered by Groq's lightning-fast Llama 3.3 model, this app delivers pragmatic (and slightly shady) legal advice with the characteristic flair of a late-night TV ad.
+
+## Features
+
+- **Saul Goodman Persona**: Authentic, fast-talking, and metaphor-heavy legal "fixer" personality.
+- **Burner Phone Aesthetic**: A gritty, dark UI with buzzing neon amber accents.
+- **Real-time Streaming**: Powered by Groq AI for nearly instantaneous responses.
+- **Secure Line**: A simulated secure connection vibe for all your sensitive "consultations".
+
+## Tech Stack
+
+- **Framework**: [Next.js 14+](https://nextjs.org/)
+- **AI Integration**: [Vercel AI SDK](https://sdk.vercel.ai/docs)
+- **Model**: [Groq](https://groq.com/) (Llama 3.3 70B)
+- **Styling**: Tailwind CSS
+- **Icons**: Lucide React
 
 ## Getting Started
 
-First, run the development server:
+### 1. Prerequisites
+You'll need a Groq API key. Get one at [console.groq.com](https://console.groq.com/).
+
+### 2. Setup
+Clone the repo and install dependencies:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/Amey2506/LWYRUP.git
+cd LWYRUP
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 3. Environment Variables
+Create a `.env.local` file in the root directory:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```env
+GROQ_API_KEY=your_groq_api_key_here
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 4. Run it
+```bash
+npm run dev
+```
+Open [http://localhost:3000](http://localhost:3000) and start your consultation.
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## Deployment on Vercel 🚀
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Deploying this app is a breeze. Here’s how to do it "clean":
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. **Push to GitHub**: Make sure your code is pushed to your repo.
+2. **Import to Vercel**: 
+   - Go to [Vercel](https://vercel.com/new).
+   - Connect your GitHub account and import the `LWYRUP` repository.
+3. **Configure Environment Variables**:
+   - In the "Environment Variables" section during setup, add:
+     - `GROQ_API_KEY`: Your real Groq API key.
+4. **Deploy**: Hit the deploy button. Vercel handles the build and serves it on a global edge network.
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**DISCLAIMER**: This app is for entertainment purposes only. I'm a lawyer, but I'm not YOUR lawyer... yet. Always consult with a real, licensed professional for actual legal matters. 
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+*Better Call Saul!*

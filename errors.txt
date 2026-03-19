@@ -1,0 +1,3 @@
+﻿src/app/api/chat/route.ts(15,17): error TS2551: Property 'toDataStreamResponse' does not exist on type 'StreamTextResult<ToolSet, Output<string, string, never>>'. Did you mean 'toTextStreamResponse'?
+src/app/page.tsx(3,25): error TS2307: Cannot find module 'ai/react' or its corresponding type declarations.
+src/app/page.tsx(90,27): error TS7006: Parameter 'm' implicitly has an 'any' type.
